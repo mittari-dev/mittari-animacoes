@@ -10,6 +10,14 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 | Kalli Corretor | R$ 397 |
 | Kalli Imobiliária | R$ 697 + R$ 69,90 por pessoa |
 
+## Dá para mostrar na tela (conferido)
+
+- Conversas no celular como o WhatsApp (#149, no ar em 26/11; falta conferir logado).
+- "Assumir a conversa" e "Eu vou" no aviso e no sininho (código: `alertas-na-tela.tsx`, `central-de-notificacoes.tsx`, `conversas-page.tsx`, conferido em 02/12).
+- A pausa do agente quando a atendente responde (#94, #102, #104, #108).
+- Importação de imóveis por XML e por planilha.
+- **A conferir antes de usar:** a etiqueta "Qualificado" e o aviso "Cliente pronto" (citados no README da U09; não achei o texto exato no código em 02/12).
+
 ## Existe hoje
 
 - Metas, Financeiro e exportação de dados.

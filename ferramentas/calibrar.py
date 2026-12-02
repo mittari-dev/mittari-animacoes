@@ -12,7 +12,7 @@ import csv, sys
 
 MINIMO = 20
 NOTAS = ["prontidao", "roteiro", "animacao"]
-RESULTADOS = ["ret3s", "envios", "salvamentos", "alcance", "porta"]
+RESULTADOS = ["ret3s", "envios", "salvamentos", "alcance", "porta", "views"]
 
 def postos(xs):
     ordem = sorted(range(len(xs)), key=lambda i: xs[i])

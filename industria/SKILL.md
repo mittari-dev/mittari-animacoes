@@ -41,7 +41,7 @@ Para chamar a skill de uma etapa, leia `industria/skills/<nome>/SKILL.md`. Só u
 ## Qualidade
 
 **Os cinco portões e o que fazer quando uma peça reprova estão em [`industria/qualidade/`](qualidade/README.md).** Leia o README de lá antes de produzir. Resumo:
-1. **Roteiro:** nota de 0 a 20, antes de gerar voz.
+1. **Roteiro:** nota de 0 a 26 (passa com 20; R1, R11 e R13 com 0 reprovam), antes de gerar voz.
 2. **Humanizer:** no máximo 2 reescritas.
 3. **Animação:** 10 camadas, nenhuma abaixo de 3.
 4. **Render:** `ferramentas/conferir-render.py`.

@@ -4,7 +4,7 @@ Cada peça passa por cinco portões, nesta ordem. A ordem segue o custo: errar n
 
 | # | Portão | Quando | Nota | Reprovou? |
 |---|---|---|---|---|
-| 1 | [Roteiro](1-roteiro.md) | Fim da etapa 7, **antes** de gerar voz | 0 a 20, com 3 eliminatórios | Volta para a etapa 6 (ou 5). Nada vai para produção |
+| 1 | [Roteiro](1-roteiro.md) | Fim da etapa 7, **antes** de gerar voz | 0 a 26 (passa com 20), com 3 eliminatórios e os vetos de R1, R11 e R13 | Volta para a etapa 6 (ou 5). Nada vai para produção |
 | 2 | [Humanizer](2-humanizer.md) | Narração, texto da tela e legenda | Passa ou não passa | No máximo 2 reescritas. Na 3ª, o problema é a ideia: volta para o ângulo |
 | 3 | [Animação](3-animacao.md) | Prévia, antes do render final | 10 camadas, de 0 a 5 | Refaz **só** a camada abaixo de 3 |
 | 4 | [Render](4-render.md) | Depois do render | Conferência técnica automática | Re-renderiza. Se a falha for de cena, só a cena |
@@ -15,7 +15,7 @@ Cada peça passa por cinco portões, nesta ordem. A ordem segue o custo: errar n
 | O que deu errado | Sintoma | Volta para | Custo de voltar |
 |---|---|---|---|
 | Ideia fraca | Não sai gancho em 3 s. O humanizer reprova 3 vezes | Etapa 5 (ângulo) | Baixo |
-| Roteiro ruim | Nota do roteiro abaixo de 15, ou um eliminatório | Etapa 6 | Baixo |
+| Roteiro ruim | Nota do roteiro abaixo de 20, um veto ou um eliminatório | Etapa 6 | Baixo |
 | Não cabe no tempo | `beat_board.py` diz DOES-NOT-FIT | Etapa 6: cortar palavras | Baixo |
 | Promessa que não existe | Recurso fora de `perfil.md` | Etapa 6. **Eliminatório** | Baixo |
 | Animação fraca | Camada com nota abaixo de 3 | Etapa 9, só a camada | Médio |

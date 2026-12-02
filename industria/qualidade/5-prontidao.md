@@ -4,7 +4,7 @@
 
 | Parte | Peso | Como vira número |
 |---|---|---|
-| Roteiro (portão 1) | 40 | `nota / 24 × 40` |
+| Roteiro (portão 1) | 40 | `nota / 26 × 40` |
 | Animação (portão 3) | 40 | `média das 10 camadas / 5 × 40` |
 | Render (portão 4) | 20 | 20 se passou sem aviso, 15 com aviso |
 

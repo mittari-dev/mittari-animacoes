@@ -13,6 +13,11 @@ Decisões do fundador em 02/12 ([Decision Log](https://github.com/mittari-dev/ce
 
 **Toda peça termina em uma porta só**, a do funil dela: call para o dono, teste grátis para o corretor.
 
+## A frase de cada porta (o que a pessoa ganha, não o formato)
+- **Dono, a call:** "Em 15 minutos, você manda a mensagem de cliente mais chata que já recebeu e vê a Kalli respondendo." *(A Kalli respondendo ao vivo depende do agente no ar: janeiro.)*
+- **Corretor, o teste:** "7 dias com a Kalli respondendo seus clientes no WhatsApp, de graça."
+- **Depois do teste** *(proposta da Central, a aprovar)*: a parceria, R$ 90 → R$ 307 → R$ 397, sem fidelidade. Quem chega pelo conteúdo e pergunta o preço recebe essa mesma conta.
+
 ## A promessa, na língua do corretor
 
 A Kalli responde o cliente no WhatsApp na hora, mesmo quando ele está numa visita, e passa para ele só quem quer visitar. Para o dono: ele sabe quem respondeu cada cliente, sem pedir print.

@@ -15,7 +15,7 @@
 3. **Palavra-chave do assunto uma vez, no começo.** É ela que faz o post aparecer na busca do Instagram.
 4. **Um pedido só.** A porta da peça (etapa 5).
 5. **Até 5 hashtags**, ou nenhuma.
-6. **A palavra da porta precisa ser do assunto** ("DEMO", "TESTE", "HORA"), e não "SIM". A skill explica por quê, em `references/pinned-comments.md`. E alguém responde no mesmo dia.
+6. **A palavra da porta precisa ser do assunto** ("DEMO" ou "TESTE", as de `marcas/<marca>/funis.md`), e não "SIM". A skill explica por quê, em `references/pinned-comments.md`. E alguém responde no mesmo dia.
 7. **Gravar em `final/legenda-para-postar.txt`** e passar pelo /humanizer.
 
 **Carrossel**
@@ -23,9 +23,11 @@
 2. **Seguir o visual de `marcas/<marca>/visual.md`.** Gravar em `pecas/<data>_<marca>_<nome>/`.
 
 **Stories do dia**
-1. **Ler `industria/skills/ig-story/SKILL.md`:** de 3 a 7 telas, com o pedido (enquete, caixa de pergunta ou quiz) na tela 4.
-2. **O tema do dia está em `marcas/<marca>/grade.md`.** Na Kalli são os Dark Stories, sem rosto: troque "um rosto ou uma mão" por uma tela, um print ou um objeto.
-3. **Quem votar ou responder vai para a lista** do dono abordar.
+1. **Seguir `marcas/<marca>/stories.md`** (a sequência de venda) e usar `industria/skills/ig-story/SKILL.md` só para a técnica de cada tela. Sem rosto: troque "um rosto ou uma mão" por uma tela, um print ou um objeto.
+2. **O formato do dia está em `marcas/<marca>/grade.md`.**
+3. **A última tela tem a figurinha de link** com o destino de `funis.md` (linha "Destino do link"). A interação (enquete, caixa, quiz) vem antes.
+4. **Passar no [portão dos Stories](../qualidade/stories.md)** antes de postar.
+5. **Quem votar ou responder** recebe resposta no direct no mesmo dia, até as 20h.
 
 ## Regras da marca que pesam aqui
 

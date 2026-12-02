@@ -1,1 +1,8 @@
-data,peca,roteiro,animacao,render,prontidao,humanizer_rodadas,ret3s,envios,salvamentos,alcance,nao_seguidores,porta
+data,peca,roteiro,animacao,render,prontidao,humanizer_rodadas,ret3s,envios,salvamentos,alcance,nao_seguidores,porta,views
+2026-10-06,A10 A vaca nao tira feriado,,,,,,44,0,0,8,,,12
+2026-10-06,C01 Toda venda comeca com uma chave,,,,,,,0,0,3,,,14
+2026-10-07,A11 O pit stop,,,,,,,0,0,2,,,0
+2026-10-08,A13 U03 A triagem,,,,,,0,0,0,3,,,2
+2026-10-08,W02 O curioso e o comprador,,,,,,0,0,0,2,,,4
+2026-11-10,U09 v1 A torre de controle,,,,,,,,,,,,163
+,T03 Para de mandar isso pro seu cliente,,,,,,,,,,,,131
