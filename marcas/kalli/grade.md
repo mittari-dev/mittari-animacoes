@@ -1,17 +1,13 @@
 # Kalli: grade
 
-**Feed 2-3-2-3-2:** 10 Reels e 2 carrosséis por semana. **Dark Stories todo dia**, sem rosto. Decisão de 22/11, confirmada em 26/11.
+**Desde 02/12: 3 Reels por semana e Stories de venda em 5 dias úteis.** Substitui a 2-3-2-3-2 de 22/11 (10 Reels e 2 carrosséis), que nunca coube na semana real: 7 peças na S05, 0 na S08, 3 ou 4 na S09. Qualidade antes de volume. Sobe só quando 3 por semana sair 4 semanas seguidas com nota de prontidão ≥ 70.
 
-| Dia | Feed | Funil | Dark Stories |
+| Dia | Feed | Funil | Stories (ver `stories.md`) |
 |---|---|---|---|
-| Segunda | 2 Reels | 1 sozinho + 1 call | Enquete sobre atendimento no fim de semana |
-| Terça | 2 Reels + 1 carrossel | 1 call + 1 sozinho + carrossel técnico | Quiz com mensagem real de cliente difícil |
-| Quarta | 2 Reels | 1 sozinho + 1 call | Bastidores da Kalli na tela real |
-| Quinta | 2 Reels + 1 carrossel | 1 call + 1 sozinho + carrossel de gestão | Provocação sobre comissão e portais |
-| Sexta | 2 Reels | 1 ponte + 1 produto ou prova | Puxa o post do dia e chama para o direct |
-| Sábado | — | — | A rotina do plantão |
-| Domingo | — | — | "Quantos clientes ficaram sem resposta hoje?" |
+| Segunda | 1 Reels | Funil 2 (corretor) | Sequência de venda, porta: teste |
+| Terça | — | — | Notícia do mercado com a leitura da Kalli |
+| Quarta | 1 Reels | Funil 1 (dono) | Sequência de venda, porta: call |
+| Quinta | — | — | "Manda a pior mensagem de cliente" |
+| Sexta | 1 Reels | Ponte ou prova | A agenda de calls da semana |
 
-**Atenção:** o §4 do Playbook ainda fala em "5 Reels + 2 carrosséis" na produção em lote. Vale a tabela acima.
-
-Fonte: [Playbook](https://github.com/mittari-dev/central/blob/main/Mittari/05%20Playbooks/Playbook%20%E2%80%94%20M%C3%A1quina%20Semanal%20de%20Conte%C3%BAdo%20%28Produ%C3%A7%C3%A3o%20em%20Lote%29.md)
+Nas próximas 6 peças, 4 seguem o gancho em teste (regra 12) e 2 são controle.

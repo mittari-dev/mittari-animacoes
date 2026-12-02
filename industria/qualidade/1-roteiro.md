@@ -16,6 +16,8 @@
 | R8 | **Fala de gente** | O /humanizer reprova | Passa na 2ª reescrita | Passa de primeira |
 | R9 | **Regras da marca** | Fere uma regra | Encosta numa regra (ex.: "lead" na legenda) | Limpa, linha por linha |
 | R10 | **Ritmo** | Frases longas, sem respiro | Ritmo regular, mas monótono | Frases curtas alternando com uma longa; dá para ler em voz alta sem perder o fôlego |
+| R11 | **Desejo** | Mostra o produto ou ensina, e ninguém sai querendo nada | Mostra o problema, mas a solução não aparece na tela real, ou o custo de ficar sem ela não aparece | Mostra o tamanho do problema na vida de quem assiste, o jeito de hoje quebrando, a solução resolvendo na tela real e o custo de ficar sem ela (dito como conta, se for conta). Quem assiste pensa "eu preciso disso" |
+| R12 | **Porta certa** | A porta não combina com quem a peça atrai | Porta do funil certo, mas a mais de um toque ("link na bio") | A porta do funil da peça (`marcas/<marca>/funis.md`) e a um toque: figurinha de link nos Stories, palavra no direct ou nos comentários |
 
 ## Eliminatórios (reprova na hora, qualquer que seja a nota)
 
@@ -25,7 +27,7 @@
 
 ## Aprovado
 
-**15 ou mais, de 20, e nenhum eliminatório.** Abaixo disso, o que fazer:
+**18 ou mais, de 24, e nenhum eliminatório.** Em peça de produto ou de fundo de funil, **R11 com 0 reprova**, qualquer que seja o total. Abaixo disso, o que fazer:
 
 | Nota baixa em | Fazer |
 |---|---|
@@ -38,3 +40,5 @@
 | R8 | [Portão 2](2-humanizer.md) |
 | R9 | Reler `regras.md` e corrigir linha por linha |
 | R10 | Ler em voz alta e cortar as frases em que faltar fôlego |
+| R11 | Os atos da peça: (1) o problema grande, como aula, na língua de quem assiste; (2) o jeito de hoje quebrando no dia real dele; (3) a solução na tela real; (4) a conta de ficar sem; (5) uma porta só. Ver `marcas/<marca>/oferta.md` |
+| R12 | Trocar "link na bio" pela porta a um toque do funil da peça |

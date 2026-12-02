@@ -16,6 +16,10 @@
 4. **Uma vez por mês, rodar `patterns --min 3`.** O que tiver 3 usos ou mais e resultado acima da mediana vai para o topo da etapa 7.
 5. **Gravar `producoes/<marca>/<AAAA-semana>-resultado.md`:** o que repetir e o que cortar. A etapa 4 da semana seguinte lê essa nota.
 
+## A linha de sexta (5 minutos, obrigatória)
+
+Toda sexta, **uma linha por peça da semana** em `marcas/<marca>/resultados.csv`, mesmo sem as notas dos portões: views (`alcance`), % que passou dos 3 s, envios, salvamentos, conversas que chegaram pela porta. Sem essa linha a etapa 4 não tem o que ler e a fábrica não aprende. Nos Stories, por sequência: quem viu a 1ª tela, quem chegou à última, toques na figurinha, cliques no link, respostas no direct e calls marcadas.
+
 ## Calibrar a previsão
 
 Cada peça postada ganha uma linha em `marcas/<marca>/resultados.csv`, com as notas e o resultado de 48 h. A cada 20 peças, `python ferramentas/calibrar.py marcas/<marca>/resultados.csv` ([portão 5](../qualidade/5-prontidao.md)).

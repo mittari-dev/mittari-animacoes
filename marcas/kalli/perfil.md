@@ -24,6 +24,7 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 - `kalli.app/onboarding`.
 - Cobrança no 5º dia do teste.
 - `?origem=` no cadastro.
+- **Site Kalli como plano próprio (R$ 67).** Está no preço, mas o plano, o selo e o endereço `kalli…/s/<corretor>` não existem no app (`docs/15`, item D5). Confirmar com o chat de código antes de uma peça vender o site.
 
 ## Com data
 

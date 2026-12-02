@@ -11,11 +11,11 @@
 
 1. **Ler `industria/skills/ig-content-planner/SKILL.md`** e `references/pillars-framework.md`.
 2. **Definir de 3 a 5 pilares** para a marca, ligados aos funis de `funis.md`, e quanto da semana vai para cada um.
-3. **Definir a mistura:** Reels para alcance, carrossel para salvamento, Stories para relacionamento. E o número de peças por dia que o dono consegue produzir **e responder**.
+3. **Definir a mistura:** Reels para alcance (trazem quem não segue), carrossel para salvamento, **Stories para converter quem já segue**: toda sequência termina numa porta a um toque (`marcas/<marca>/stories.md`, quando existir). E o número de peças por dia que o dono consegue produzir **e responder**.
 4. **Gravar em `marcas/<marca>/grade.md`.** O dono aprova.
 5. **A cada ciclo, revisar** com a nota da etapa 13. A grade muda por resultado, não por gosto.
 
-Na Kalli, a grade 2-3-2-3-2 já está aprovada. Esta etapa só volta no próximo ciclo.
+Na Kalli, a grade de 02/12 (3 Reels por semana e Stories de venda em 5 dias úteis) substitui a 2-3-2-3-2, que nunca coube na semana real.
 
 ## Regras da marca que pesam aqui
 
