@@ -6,7 +6,7 @@
 
 | # | Critério | 0 | 1 | 2 |
 |---|---|---|---|---|
-| R1 | **Gancho** | Tema ("4 dicas para…"), cumprimento, apresentação, dia e hora ("Sábado, 16h") ou a resposta entregue já no gancho ("Nunca responda só 'sim'") | Concreto, mas não abre pergunta, ou leva mais de 2 s | **Abre uma pergunta que só o fim responde**, de preferência sobre um objeto na tela ("Por que esses aviões andam em círculo?", "Para de mandar isso pro seu cliente"). O gancho não entrega a resposta. Dito em menos de 2 s |
+| R1 | **Gancho** | Tema ("4 dicas para…"), cumprimento, apresentação, dia e hora ("Sábado, 16h") ou a resposta entregue já no gancho ("Nunca responda só 'sim'") | Concreto, mas não abre pergunta, ou leva mais de 2 s | **Abre uma pergunta que só o fim responde**, de preferência sobre um objeto na tela ("Por que esses aviões andam em círculo?", "Para de mandar isso pro seu cliente"). O gancho não entrega a resposta. Dito em até 2 s, **ou até 3 s quando o objeto já aparece na tela no primeiro quadro** (fundador, 05/12: a regra de 2 s empurrava o gancho para frase de slogan) |
 | R2 | **Uma ideia só** | Duas mensagens disputando | Uma ideia, com um desvio | Dá para resumir em uma frase |
 | R3 | **O vilão** | Não há obstáculo, só o produto | O obstáculo é genérico ("falta de tempo") | O obstáculo tem nome e mecanismo (na Kalli: o método manual, e como ele quebra) |
 | R4 | **Promessa = entrega** | O gancho promete o que o vídeo não mostra | Entrega pela metade | O fim responde exatamente ao que o gancho abriu |
