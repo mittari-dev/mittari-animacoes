@@ -25,6 +25,8 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 
 ## Não existe (não prometer)
 
+- **Entender áudio.** O agente recebe só "[o cliente enviou um áudio]" (`backend-go/pkg/handlers/evolution.go:703`, conferido em 05/12). Não dizer que a Kalli ouve, resume ou responde o conteúdo de um áudio.
+
 - Resposta automática no Direct para "TESTE" e "DEMO". **Hoje a resposta é manual.**
 - Agendamento com 3 lembretes no WhatsApp.
 - Resumo matinal durante o teste.
