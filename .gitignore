@@ -23,3 +23,8 @@ render.log
 videos/**/trabalho/assets/kit/
 ferramentas/hyperframes/modelo-cena/trabalho/assets/
 ferramentas/hyperframes/modelo-cena/trabalho/index.html
+
+# Vitrine dos efeitos (05/12): só a cena vai para o Git
+ferramentas/hyperframes/vitrine/trabalho/index.html
+ferramentas/hyperframes/vitrine/trabalho/_teste.html
+ferramentas/hyperframes/vitrine/trabalho/assets/

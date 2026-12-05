@@ -5,7 +5,7 @@
 **Como:**
 1. Tirar uma captura a cada 2 s e uma em cada troca de cena. O `conferir-render.py --capturas` faz isso depois do render. Na prévia, faça à mão.
 2. Dar nota de 0 a 5 a cada camada, olhando as capturas e o vídeo inteiro no celular.
-3. Anotar as 10 notas na ficha.
+3. Anotar as 11 notas na ficha, e no `cena.json` a lista `"efeitos"` usada.
 
 **Aprovado: nenhuma camada abaixo de 3.** Camada abaixo de 3 é refeita sozinha. O resto do vídeo não se mexe.
 
@@ -23,6 +23,22 @@ Origem: o diagnóstico de 05/10 na Central (`18 Conteúdo/00 Manual/Animação �
 | 8 | **Transição** | Corte seco ou fade em tudo | Corte com som | Corte casado, máscara ou virada de tema | `beat-sync-editing`: cortar na frase musical |
 | 9 | **Som** | Só a narração | Narração e trilha | Trilha, mais um efeito em **todo** corte e em toda entrada importante | Sons da biblioteca. Som no quadro 1 |
 | 10 | **Ritmo** | Algo parado mais de 2 s | Muda algo a cada 1,5 a 2 s | Ritmo que acelera até o ponto alto e respira depois | O `conferir-render.py` acha os trechos parados |
+| 11 | **Imagem** *(05/12)* | Tudo é desenho de CSS | Uma imagem de verdade: tela do app (réplica do código) ou foto | Mistura: foto ou vídeo de banco, imagem gerada ou modificada, tela do app e desenho, cada uma onde conta mais | `FOTO()` em `ferramentas/hyperframes/efeitos.js`; telas em `marcas/kalli/kit/telas.js`. Ver "Imagens" abaixo |
+
+## Variedade entre peças (05/12)
+
+Duas peças postadas em seguida **não repetem o efeito principal** (o que segura o gancho e a virada). Cada peça usa 3 ou 4 efeitos de `ferramentas/hyperframes/efeitos.js` e anota a lista em `"efeitos"` no `cena.json`. Antes de montar, conferir a lista da peça anterior. Quem vê duas seguidas não pode reconhecer o molde.
+
+Os efeitos: `CAMERA` (entra num objeto), `LUZ` (reflexo varrendo), `CHICOTE` (transição borrada), `FLASH` (clarão), `VAZAMENTO` (luz quente atravessando), `CONGELA` (a conversa esfria), `GLITCH` (falha de sinal), `PARTICULAS` (poeira de luz atrás), `RISCA` (traço no balão), `CONTADOR` (número subindo), `PARALAXE`, `FOTO` (imagem de fundo com movimento). Texturas do quadro: `"textura": "papel" | "tela" | "vhs"` no `cena.json`. A vitrine com todos está em `ferramentas/hyperframes/vitrine/`.
+
+## Imagens (05/12)
+
+**Não gravamos imagem própria** (decisão do dono, 05/12). O que entra:
+1. **Telas do app**, sempre réplica feita do código (`marcas/kalli/kit/telas.js`), só com o que está em `perfil.md`.
+2. **Foto ou vídeo de banco com licença comercial** (Pexels ou Unsplash, por exemplo). A fonte e a licença vão em `industria/biblioteca/imagens/FONTES.md`. Nada com rosto de pessoa reconhecível no papel de corretor ou cliente.
+3. **Imagem gerada ou modificada** (ElevenLabs Image ou outra), para o que o banco não tem: placa "VENDE" num portão da Região dos Lagos, a Via Lagos parada. **Gasta crédito: gerar uma vez e guardar em `industria/biblioteca/imagens/`.** O prompt vai no `FONTES.md`.
+
+Foto entra escurecida (`brilho` 0,4 a 0,6) e com movimento, atrás do objeto, nunca como o objeto central sozinha.
 
 ## O que a marca acrescenta
 

@@ -1,0 +1,39 @@
+/* Réplicas das telas da Kalli (ver telas.js). Valores do código do app, em escala 2x. */
+.app-urg { width:100%; overflow:hidden; border-radius:28px; border:2px solid rgba(255,107,43,.6); background:#120a06; box-shadow:0 32px 96px rgba(0,0,0,.7); font-family:Inter; }
+.app-urg-top { padding:20px 28px 0 32px; }
+.app-urg-tag { display:inline-flex; align-items:center; gap:16px; font:700 22px Inter; letter-spacing:.08em; text-transform:uppercase; color:#FF6B2B; }
+.app-urg-tag i { width:16px; height:16px; border-radius:50%; background:#FF6B2B; box-shadow:0 0 0 8px rgba(255,107,43,.18); }
+.app-urg-body { padding:8px 32px 28px; }
+.app-urg-tit { font:700 30px Inter; color:#E8E8E0; }
+.app-urg-txt { margin-top:8px; font:500 26px/1.35 Inter; color:#c8c8c0; }
+.app-urg-obs { margin-top:16px; font:500 24px Inter; color:#9a9a92; }
+.app-urg-barra { margin-top:20px; height:12px; border-radius:6px; overflow:hidden; background:#2a1a10; }
+.app-urg-barra b { display:block; height:12px; background:#FF6B2B; }
+.app-urg-acoes { display:flex; gap:16px; padding:0 32px 32px; }
+.app-btn-urg { flex:1; height:88px; border-radius:20px; background:#FF6B2B; color:#000; font:700 28px Inter; display:flex; align-items:center; justify-content:center; }
+.app-btn-fan { height:88px; border-radius:20px; border:2px solid #2a2a2a; padding:0 28px; color:#E8E8E0; font:600 26px Inter; display:flex; align-items:center; }
+.app-lista { width:100%; background:#000; font-family:Inter; }
+.app-item { display:flex; gap:24px; padding:28px 32px; border-bottom:2px solid #1c1c1c; }
+.app-item.ativa { background:#111111; }
+.app-ava { width:80px; height:80px; flex:none; border-radius:50%; background:#2a2a2a; color:#E8E8E0; font:700 26px Inter; display:flex; align-items:center; justify-content:center; }
+.app-ava.dest { background:#B8FF4F; color:#000; }
+.app-item-m { flex:1; min-width:0; }
+.app-item-l1 { display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
+.app-nome { font:600 32px Inter; color:#E8E8E0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.app-nome.nl { font-weight:700; }
+.app-hora { font:500 24px Inter; color:#9a9a92; }
+.app-hora.nl { font-weight:600; color:#B8FF4F; }
+.app-previa { margin-top:4px; font:500 26px Inter; color:#9a9a92; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.app-etqs { margin-top:12px; display:flex; flex-wrap:wrap; gap:12px; }
+.app-etq { height:40px; border-radius:20px; padding:0 16px; display:inline-flex; align-items:center; font:600 22px Inter; background:#1a1a1a; color:#C8C8C0; }
+.app-etq.agente { background:rgba(184,255,79,.10); color:#B8FF4F; }
+.app-etq.pessoa { background:rgba(255,107,43,.14); color:#FF6B2B; }
+.app-nl { align-self:center; width:40px; height:40px; flex:none; border-radius:50%; background:#B8FF4F; color:#000; font:700 22px Inter; display:flex; align-items:center; justify-content:center; }
+.app-conv { width:100%; height:100%; background:#050505; font-family:Inter; display:flex; flex-direction:column; }
+.app-conv-hdr { display:flex; align-items:center; gap:20px; padding:24px 32px; border-bottom:2px solid #1c1c1c; background:#000; }
+.app-conv-nome { font:600 32px Inter; color:#E8E8E0; }
+.app-conv-msgs { flex:1; padding:24px; display:flex; flex-direction:column; gap:16px; }
+.app-msg { width:fit-content; max-width:82%; border-radius:32px; padding:16px 24px; font:500 30px/1.5 Inter; color:#E8E8E0; }
+.app-msg.in { background:#161616; border-top-left-radius:8px; }
+.app-msg.out { margin-left:auto; background:rgba(184,255,79,.12); border:2px solid rgba(184,255,79,.25); border-top-right-radius:8px; }
+.app-msg-q { margin-top:8px; text-align:right; font:500 22px Inter; color:#9a9a92; }

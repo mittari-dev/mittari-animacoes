@@ -7,11 +7,15 @@ Veio da Leva 03 (série "Você não viu", feita no PC remoto em 11/11) e foi gen
 | Arquivo | O que faz |
 |---|---|
 | `kit.js` | Atalhos de animação: `F`, `SHOW`, `HIDE`, `OUT`, `POP`, `BUB`, `PULSE`, `SHAKE`, `MARK`, `lines()` (letra palavra por palavra), `typeWords()`, `porta()` e `fim()` (câmera que nunca para e grão). `W(t)` converte o tempo do `words.json` para a voz 10% mais rápida |
+| `efeitos.js` e `efeitos.css` | **(05/12)** Efeitos prontos: `CAMERA`, `LUZ`, `CHICOTE`, `FLASH`, `VAZAMENTO`, `CONGELA`, `GLITCH`, `FOTO`, `PARTICULAS`, `RISCA`, `CONTADOR`, `PARALAXE`, e texturas do quadro (`"textura"` no `cena.json`). Regra de variedade no [portão 3](../../industria/qualidade/3-animacao.md) |
+| `vitrine/` | Uma cena de 14 s com todos os efeitos e as telas do app. Para conferir depois de mexer no kit e para o dono escolher |
 | `montar.mjs` | Junta `kit.js`, o `kit.css` da marca e a cena num `index.html`. Copia o kit da marca para `trabalho/assets/kit/` |
 | `mix.sh` | Áudio: voz 10% mais rápida, trilha cortada no tamanho e abaixada quando a voz entra |
 | `render.sh` | Monta, renderiza em 60 qps, fecha (−14 LUFS, capa, tira de conferência) e roda o portão 4 |
 | `finalizar.sh` | Chamado pelo `render.sh` |
 | `modelo-cena/` | O ponto de partida de um vídeo novo: gancho, uma frase e a porta |
+
+Se a marca tiver `kit/telas.js` e `kit/telas.css` (réplicas das telas do app), o montador inclui. A Kalli tem `TELA.aviso()`, `TELA.lista()` e `TELA.conversa()`.
 
 O visual de cada marca (cores, fontes, celular, balões, porta) fica em `marcas/<marca>/kit/kit.css`, e o nome e o logo em `marcas/<marca>/kit/marca.json`. As cores da porta e dos ícones vêm de `--acento` e `--fundo`.
 

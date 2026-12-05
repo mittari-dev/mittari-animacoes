@@ -12,9 +12,10 @@ O que a fábrica já tem para montar um vídeo sem gerar tudo de novo: sons, tri
 | **Trilhas** | 34 diferentes | `videos/<peça>/trabalho/assets/trilha*.mp3` | Geradas no ElevenLabs Music, **uma por vídeo, e nenhuma reaproveitada**. Prompt base na Leva 02: *"upbeat minimal electronic beat, punchy, modern, no vocals, loopable, for a 30 second social video"*, de 100 a 120 BPM |
 | **Vozes** | 1 voz: **Sandro Dutra** (ElevenLabs, `qPfM2laM0pRL4rrZtBGl`), oficial da Kalli desde 07/10 | `marcas/kalli/visual.md` | Na Leva 02: estabilidade baixa, velocidade 1,1. 34 narrações já geradas |
 | **Tempo por palavra** | 1 por narração (`*-words.json`) | `_dev/` ou `_audio/` da peça | Hoje sai do ElevenLabs Scribe, que gasta crédito. O `faster-whisper` faz o mesmo de graça, no PC |
-| **Texturas** | Grão e símbolo | `marcas/kalli/kit/` | Vinheta e brilho são CSS, no `index.html` da Leva 03 |
+| **Texturas** | Grão e símbolo; papel, tela e VHS (05/12) | `marcas/kalli/kit/` e `ferramentas/hyperframes/efeitos.css` | `"textura"` no `cena.json` |
+| **Efeitos** | 12 (05/12) | `ferramentas/hyperframes/efeitos.js` | Vitrine com todos em `ferramentas/hyperframes/vitrine/` |
 | **Imagens** | 406 diferentes, 22 reaproveitadas | Inventário | Fotos de imóvel (cozinha, sala, varanda) no `curioso-e-comprador-3d` |
-| **Telas reais do app** | **Nenhuma** | — | Hoje as telas são desenhadas em HTML. Ver "Telas reais" abaixo |
+| **Telas do app** | 3 réplicas feitas do código (05/12): aviso urgente ("Assumir a conversa" e "Eu vou"), lista de Conversas e a conversa | `marcas/kalli/kit/telas.js` e `telas.css` | Copiadas de `alertas-na-tela.tsx` e `conversas-page.tsx`. Quando o app mudar, refazer |
 | **Objetos 3D** | 2 cenas do Blender (ImobiFlow, filme de produto, deitado e em pé) | `videos/2026-10-05_imobiflow_filme-3d/trabalho/project/` | **Não existe ainda o celular 3D da Kalli**, que a Stack 2.0 pede |
 
 ## Como acrescentar

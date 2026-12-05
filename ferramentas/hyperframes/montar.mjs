@@ -34,6 +34,12 @@ fs.cpSync(kitDir, path.join(dir, "assets", "kit"), { recursive: true });
 const rd = (f) => fs.readFileSync(path.join(dir, f), "utf8");
 const kitCss = fs.readFileSync(path.join(kitDir, "kit.css"), "utf8");
 const kitJs = fs.readFileSync(path.join(aqui, "kit.js"), "utf8");
+// Efeitos da casa (05/12) e, se a marca tiver, as réplicas das telas do app (marcas/<marca>/kit/telas.*).
+const efeitosJs = fs.readFileSync(path.join(aqui, "efeitos.js"), "utf8");
+const efeitosCss = fs.readFileSync(path.join(aqui, "efeitos.css"), "utf8");
+const opc = (f) => (fs.existsSync(path.join(kitDir, f)) ? fs.readFileSync(path.join(kitDir, f), "utf8") : "");
+const telasJs = opc("telas.js"), telasCss = opc("telas.css");
+const textura = c.textura ? ` class="${c.textura}"` : "";
 for (const [f] of c.audio) if (!fs.existsSync(path.join(dir, "assets", f))) { console.error("áudio não encontrado: assets/" + f); process.exit(1); }
 const audio = c.audio.map(([f, s, d, v], i) => `  <audio id="a${i}" src="assets/${f}" data-start="${s}" data-duration="${d}" data-volume="${v}"></audio>`).join("\n");
 const W = m.largura || 1080, H = m.altura || 1920, FPS = m.fps || 60;
@@ -43,11 +49,14 @@ const html = `<!doctype html>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <style>
 ${kitCss}
+${efeitosCss}
+${telasCss}
 ${rd(c.css)}
 </style></head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-width="${W}" data-height="${H}" data-duration="${c.dur}" data-fps="${FPS}">
   <div id="bg"></div>
+  <div id="fotos"></div>
   <div id="glow"></div>
   <div id="stage" data-layout-allow-overlap>
     <div id="world" data-layout-allow-overlap>
@@ -64,13 +73,17 @@ ${rd(c.html)}
     <div id="pK"><img src="assets/kit/${m.logo}" alt="" />${m.nome}<span>${c.assinatura ?? m.assinatura_padrao ?? ""}</span></div>
   </div>
   <div id="grain"></div>
+  <div id="textura"${textura}></div>
   <div id="vig"></div>
+  <div id="flash"></div>
 ${audio}
 </div>
 <script>
 const DUR = ${c.dur};
 const SEED = ${c.seed};
 ${kitJs}
+${efeitosJs}
+${telasJs}
 ${rd(c.js)}
 fim();
 </script>
