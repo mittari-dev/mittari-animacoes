@@ -28,6 +28,7 @@ A Kalli responde o cliente no WhatsApp na hora, mesmo quando ele está numa visi
 |---|---|
 | "Tem fidelidade?" e "a partir do segundo mês qual o valor" (corretor, 13/11) | Na parceria, sem fidelidade: R$ 90, depois R$ 307, depois R$ 397. Dá para sair quando quiser |
 | "Qual valor mensal" (10/11) | Dizer o valor na hora, com a conta da parceria. Esconder preço afasta |
+| "Esse aplicativo tá bem amarrado?" / "não quero ser cobaia" (Zelter, 19/11) | Tá. Pronto há uns 3 meses, construído e testado há quase um ano. O cliente não testa nada: a gente entrega funcionando. Vender praticidade e confiança, nunca "app novo" |
 | "Já trabalhamos com a Kommo" (escritório, 10/11) e "já tenho uma agência que cuida do meu CRM" (12/11) | A Kalli não é mais um CRM para preencher: ela responde o cliente no WhatsApp na hora e passa só quem quer visitar. Funciona junto |
 | "Me chama no início do ano" (06/11) e "deixa para um outro momento" (13/11) | Anotar e chamar na data. O "agora não" não é não |
 | "Não tô vendendo nada" (corretor sozinho, novembro) | É o caixa, não o preço (Selic e fim de ano). A imobiliária tem caixa; o corretor, hoje, menos |

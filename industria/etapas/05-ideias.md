@@ -5,7 +5,7 @@
 | **Entra** | Grade, `marcas/<marca>/angulos.md` |
 | **Sai** | `producoes/<marca>/<semana>.md`: uma linha por peça, com funil, ângulo e porta |
 | **Skill** | `viral-short-form-ideas` (ideias em volume, matriz de pilares, garimpo). No banco: `reverse-engineer-marketing` (depende de dados pagos) |
-| **Portão** | Nenhum ângulo repete na semana. Cada peça tem funil e porta |
+| **Portão** | Nenhum ângulo repete na semana **nem no lote**: tema, ângulo, estrutura (o que acontece em cada trecho) e fim diferentes em cada peça. Cada peça tem funil e porta |
 
 ## Como fazer
 

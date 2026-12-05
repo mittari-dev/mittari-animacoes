@@ -19,4 +19,10 @@ Valem em todas as etapas e vencem qualquer skill.
 11. **A porta a um toque.** "Link na bio" tira a pessoa do scroll. Nos Stories, figurinha de link. No Reels, uma palavra no direct ou nos comentários (a resposta ainda é manual, ver regra 7).
 12. **Em teste, ainda não é regra:** o gancho que aponta um objeto e abre uma pergunta sem resposta, com o produto só no fim (R1 e R13). Próximas 6 peças: 4 nesse padrão e 2 de controle, **todas com a mesma porta**, para não misturar as causas. **Base:** a mediana de views em 7 dias das peças de outubro e novembro (em `resultados.csv`). **Vira regra se** 3 das 4 passarem de 3× essa mediana, **e** a média de views das 4 passar a média dos 2 controles, **e** a média das 4 passar de 50% de retenção aos 3 s (controles corrigidos em 05/12: antes não entravam na conta). **Cada peça ensina uma coisa diferente**: só o padrão do gancho fica igual.
 
+13. **Cada peça de um lote tem tema, ângulo e estrutura próprios** (fundador, 05/12, depois da 3ª auditoria). Um tema tem mil ângulos, e é o ângulo que define a peça. Tema parecido com ângulo parecido produz o mesmo vídeo. O teste de 6 peças de 05/12 errou nisso: cinco ângulos do mesmo problema e o mesmo fim nas seis ("responde na hora", "até 24 mil", "Manda TESTE"). No lote:
+   - nenhum par de peças com o mesmo tema **e** um ângulo parecido;
+   - a mesma fala ou o mesmo acontecimento não cai no mesmo segundo em duas peças;
+   - o fim muda: a conta, a frase do produto e a forma do pedido. A porta (a palavra que a pessoa manda) pode ser a mesma, se o teste pedir;
+   - a lição de uma peça vencedora não se repete em outra peça do lote.
+
 Fontes: [Handoff do agy](https://github.com/mittari-dev/central/blob/main/Mittari/Inbox/Handoff%20do%20agy%20%E2%80%94%20conte%C3%BAdo%2C%20funis%20e%20skills%20%2823-11-2026%29.md) · [Banco de Ângulos](https://github.com/mittari-dev/central/blob/main/Mittari/18%20Conte%C3%BAdo/00%20Manual/Banco%20de%20%C3%82ngulos%20%E2%80%94%20Um%20Problema%2C%20V%C3%A1rios%20Jeitos%20de%20Contar.md)
