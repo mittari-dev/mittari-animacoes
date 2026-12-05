@@ -16,6 +16,7 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 - "Assumir a conversa" e "Eu vou" no aviso e no sininho (código: `alertas-na-tela.tsx`, `central-de-notificacoes.tsx`, `conversas-page.tsx`, conferido em 02/12).
 - **O agente responde o cliente no WhatsApp do corretor, na hora**, com as perguntas configuradas no Meu Agente (o que procura, o dia da visita; fundador). Ele marca a visita. Uma visita marcada sem corretor gera o aviso "Visita sem corretor" com o botão "Eu vou", e sem ninguém confirmado a Kalli cancela e oferece remarcar (réplica em `kit/telas.js`, a partir do código). **⚠️ Fora do ar até a VPS voltar (02 e 03/01/2027): nenhuma peça que mostra a Kalli respondendo vai ao ar antes disso.**
 - Toda conversa fica na lista de Conversas, inclusive as que a Kalli respondeu sozinha.
+- **O Meu Agente** guarda a região e os bairros, a faixa de preço, o que a Kalli não pode prometer, quando chamar o corretor e as perguntas frequentes. A Kalli responde com isso. Fonte: o Zelter configurou os bairros, o "nunca fazer" e 4 perguntas frequentes em 02/12 (lido no banco pela Central), e a implantação do Kit de Venda. **A conferir:** como a resposta sai quando o cliente pergunta de um bairro.
 - A pausa do agente quando a atendente responde (#94, #102, #104, #108).
 - Importação de imóveis por XML e por planilha.
 - **A conferir antes de usar:** a etiqueta "Qualificado" e o aviso "Cliente pronto" (citados no README da U09; não achei o texto exato no código em 02/12).
