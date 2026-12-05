@@ -22,6 +22,9 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 
 - Metas, Financeiro e exportação de dados.
 - Convite dentro do app (#112 e #113).
+- Importação de clientes por planilha (`.csv` e `.xlsx`: nome, WhatsApp, e-mail), com a opção de a Kalli puxar conversa (`leads_import.go`, conferido em 05/12).
+- `?origem=` com qualquer valor: `kalli.mittari.com.br/?origem=bio-instagram` chega como "bio-instagram" (fundador, 05/12).
+- Conta de demonstração com tudo ligado e dados de exemplo (fundador, 05/12).
 
 ## Não existe (não prometer)
 
@@ -33,7 +36,6 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 - Mensagem automática ao ativar.
 - `kalli.app/onboarding`.
 - Cobrança no 5º dia do teste.
-- `?origem=` no cadastro.
 - **Site Kalli como plano próprio (R$ 67).** Está no preço, mas o plano, o selo e o endereço `kalli…/s/<corretor>` não existem no app (`docs/15`, item D5). Confirmar com o chat de código antes de uma peça vender o site.
 
 ## Com data
