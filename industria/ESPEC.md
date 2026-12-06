@@ -13,6 +13,7 @@ status: rascunho para o fundador aprovar. Nada é construído antes disso.
 >
 > O que o vídeo novo precisa ter:
 > - **Cara de cinema.** Design de verdade, com fontes diferentes, técnicas de design interessantes e movimento fluido. Uma coisa bonita e sólida.
+> - **Arriscar.** A identidade da marca predomina, mas não engessa: valem outras cores, fontes, traços, símbolos e imagens reais recortadas ou modificadas, como uma notícia em colagem. Os cuidados estão em `marcas/<marca>/visual.md`.
 > - **Som:** um SFX para cada acontecimento da tela.
 > - **Narração envolvente** (ElevenLabs).
 > - **Um roteiro completo que prende,** e que gera interesse, curiosidade e desejo pelo app.
