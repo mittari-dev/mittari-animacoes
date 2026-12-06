@@ -1,6 +1,6 @@
-# Kalli: 3 peças de quarta para o dono de imobiliária (Funil 1, rascunho 05/12/2026)
+# Kalli: 3 peças de quarta para o dono de imobiliária (Funil 1, aprovadas 05/12/2026)
 
-**Estado:** rascunho, fora do teste da regra 12. Não passou por revisor nem pelo /humanizer. O fundador aprova antes de gravar.
+**Estado:** aprovadas pelo fundador em 05/12, fora do teste da regra 12. Antes de produzir: /humanizer e portão 1. Voz ElevenLabs e um som para cada acontecimento da tela, como no teste. O bug do `full_name` foi resolvido (fundador, 05/12), mas a tela da peça A ainda precisa ser conferida.
 
 - **Porta:** DEMO no direct. O fundador responde e manda 2 horários (`funis.md`). A call tem 15 minutos.
 - **Quando:** as quartas das 3 semanas do teste. As peças A e B mostram a Kalli respondendo, e por isso só vão ao ar com a VPS de volta (02 e 03/01/2027).
