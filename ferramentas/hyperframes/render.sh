@@ -11,4 +11,5 @@ mkdir -p "$V/final" "$V/trabalho/_dev"
 node "$AQUI/montar.mjs" "$V"
 ( cd "$V/trabalho" && rm -rf _dev/snap && npx --yes hyperframes@0.8.206 render -f 60 -q high -o _dev/render-bruto.mp4 > render.log 2>&1 )
 "$AQUI/finalizar.sh" "$V" "$N" "$C"
-python "$RAIZ/ferramentas/conferir-render.py" "$V/final/${N}_60fps.mp4" --capturas "$V/revisao"
+PY=python; $PY -c "" 2>/dev/null || PY=py   # no Windows, "python" pode ser o atalho da Microsoft Store
+$PY "$RAIZ/ferramentas/conferir-render.py" "$V/final/${N}_60fps.mp4" --capturas "$V/revisao"
