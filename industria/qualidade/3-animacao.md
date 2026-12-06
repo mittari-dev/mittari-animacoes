@@ -5,7 +5,7 @@
 **Como:**
 1. Tirar uma captura a cada 2 s e uma em cada troca de cena. O `conferir-render.py --capturas` faz isso depois do render. Na prévia, faça à mão.
 2. Dar nota de 0 a 5 a cada camada, olhando as capturas e o vídeo inteiro no celular.
-3. Anotar as 11 notas na ficha, e no `cena.json` a lista `"efeitos"` usada.
+3. Anotar as 12 notas na ficha, e no `cena.json` a lista `"efeitos"` usada.
 
 **Aprovado: nenhuma camada abaixo de 3.** Camada abaixo de 3 é refeita sozinha. O resto do vídeo não se mexe.
 
@@ -24,6 +24,7 @@ Origem: o diagnóstico de 05/10 na Central (`18 Conteúdo/00 Manual/Animação �
 | 9 | **Som** | Só a narração | Narração e trilha | Trilha, mais um efeito em **todo** corte e em toda entrada importante | Sons da biblioteca. Som no quadro 1 |
 | 10 | **Ritmo** | Algo parado mais de 2 s | Muda algo a cada 1,5 a 2 s | Ritmo que acelera até o ponto alto e respira depois | O `conferir-render.py` acha os trechos parados |
 | 11 | **Imagem** *(05/12)* | Tudo é desenho de CSS | Uma imagem de verdade: tela do app (réplica do código) ou foto | Mistura: foto ou vídeo de banco, imagem gerada ou modificada, tela do app e desenho, cada uma onde conta mais | `FOTO()` em `ferramentas/hyperframes/efeitos.js`; telas em `marcas/kalli/kit/telas.js`. Ver "Imagens" abaixo |
+| 12 | **Conceito** *(v2, 05/12)* | O formato antigo: a tela do app no centro, texto embaixo e o pedido no fim. **Nota 0, e a peça reprova** | Segue o `conceito.md` aprovado, com um estilo de `industria/estilos.md`, mas uma parte cai no modelo | O vídeo inteiro é o conceito: o mundo visual, as fontes, a paleta, o ponto alto e o mapa de som do `conceito.md`, e não se confunde com a peça anterior | Etapa 8, Parte A. Se a prévia não parece o conceito, volte à etapa 8, não à 9 |
 
 ## Variedade entre peças (05/12)
 
@@ -38,7 +39,9 @@ Os efeitos: `CAMERA` (entra num objeto), `LUZ` (reflexo varrendo), `CHICOTE` (tr
 2. **Foto ou vídeo de banco com licença comercial** (Pexels ou Unsplash, por exemplo). A fonte e a licença vão em `industria/biblioteca/imagens/FONTES.md`. Nada com rosto de pessoa reconhecível no papel de corretor ou cliente.
 3. **Imagem gerada ou modificada** (ElevenLabs Image ou outra), para o que o banco não tem: placa "VENDE" num portão da Região dos Lagos, a Via Lagos parada. **Gasta crédito: gerar uma vez e guardar em `industria/biblioteca/imagens/`.** O prompt vai no `FONTES.md`.
 
-Foto entra escurecida (`brilho` 0,4 a 0,6) e com movimento, atrás do objeto, nunca como o objeto central sozinha.
+Foto entra escurecida (`brilho` 0,4 a 0,6) e com movimento, atrás do objeto. **A exceção é a colagem** (estilo B de `industria/estilos.md`): nela, a imagem recortada e modificada é o próprio objeto.
+
+**Recorte de notícia:** a notícia é recriada por nós (manchete reescrita, foto de banco), e a fonte vai na tela. Print de portal de notícia tem dono. Os outros cuidados estão em `marcas/<marca>/visual.md`.
 
 ## O que a marca acrescenta
 

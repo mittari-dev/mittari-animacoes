@@ -26,7 +26,7 @@ Onde a fábrica gasta, e as regras para gastar menos sem cair a qualidade.
 3. **Trilha: procurar primeiro no inventário** (`industria/biblioteca/inventario.md`). Uma trilha de 35 s serve a vários vídeos do mesmo clima. Trilha nova vai para `industria/biblioteca/trilhas/` com o prompt.
 4. **Efeito sonoro: só do kit ou da biblioteca.** Gerar efeito novo só quando nenhum serve, e ele entra na biblioteca.
 5. **Tempo por palavra:** o `faster-whisper` faz no PC, sem crédito. O Scribe fica para quando o whisper errar.
-6. **Sem crédito, a peça não para:** o dono grava a narração no celular, ou sai uma versão só com texto e trilha.
+6. **A voz é sempre ElevenLabs** (fundador, 05/12). Sem crédito, a peça espera e o dono é avisado. Não sai versão sem voz.
 
 **PC remoto**
 1. **Prévia antes do render** (`npm run dev`). O portão 3 é feito na prévia.

@@ -4,7 +4,7 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 
 **Regra:** uma skill do banco só entra no guia depois de lida inteira, adaptada (`industria/skills/<nome>/` + `ORIGEM.md`) e ligada a uma etapa.
 
-- **No guia:** 24 skills (`industria/skills/`).
+- **No guia:** 40 skills (`industria/skills/`), 16 delas trazidas do banco na v2 (05/12).
 - **No banco:** 228.
 - **Lidas pela Central:** marcadas com ✔ e o motivo de terem ficado de fora.
 - **Não lidas:** só a primeira frase da descrição original.
@@ -55,25 +55,25 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 | `accessible-animation` | ✔ Etapa 10. Movimento reduzido em sites, e não em vídeo renderizado |
 | `after-effects` | This skill should be used when the user asks anything about Adobe After Effects — to "write an After Effects expression", "make a wiggle / loopOut / inertial bo… |
 | `animated-infographic` | This skill should be used when the user asks to "make an animated infographic", "create an infographic video", "build an infographic animation", "animate an exp… |
-| `animation-principles` | This skill should be used when the user asks to "make this animation feel natural", "fix motion that feels stiff/floaty/cheap", "my animation looks robotic", "c… |
+| `animation-principles` | ➜ **No guia desde a v2 (05/12):** `industria/skills/animation-principles/` |
 | `ascii-animation` | This skill should be used when the user asks to "make an ASCII animation", "build a terminal/CLI intro or loader", "convert an image or video to ASCII art", "ad… |
 | `chart-animation` | This skill should be used when the user asks to "make a bar chart race", "turn a CSV into a video", "build an animated data visualization", "create an animated … |
-| `color-motion` | This skill should be used when the user asks to "build a color palette for a motion piece", "make a gradient background", "animate a color transition", "interpo… |
+| `color-motion` | ➜ **No guia desde a v2 (05/12):** `industria/skills/color-motion/` |
 | `countdown-video` | This skill should be used when the user asks to "make a countdown timer video", "create a countdown animation", "build a stream starting soon countdown", "do an… |
 | `create-remotion-geist` | ✔ Etapa 9. Remotion com o visual da Vercel |
-| `diagram-animation` | This skill should be used when the user asks to "animate this diagram", "build a flowchart that reveals step by step", "animate an architecture/sequence diagram… |
+| `diagram-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/diagram-animation/` |
 | `explainer-video` | This skill should be used when the user asks to "make an explainer video", "turn this into a short explainer", "write a script and storyboard for a product vide… |
 | `glassmorphism` | This skill should be used when the user asks to "add a glassmorphism effect", "frosted glass UI", "Apple liquid glass style", "frosted blur card", "translucent … |
 | `gsap-web` | ✔ Etapa 9. GSAP para sites (rolagem). O HyperFrames cobre o que usamos |
-| `image` | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, soci… |
-| `isometric-animation` | This skill should be used when the user asks to "make an isometric animation", "build a 2.5D isometric scene", "create an isometric infographic", "animate an ex… |
-| `logo-animation` | This skill should be used when the user asks to "animate our logo", "make a logo intro/stinger", "build a brand reveal", "create an app splash animation", "loop… |
-| `lottie-animation` | This skill should be used when the user asks to "add a Lottie animation", "play a .lottie or .json animation", "integrate a Bodymovin/After Effects animation on… |
+| `image` | ➜ **No guia desde a v2 (05/12):** `industria/skills/image/` |
+| `isometric-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/isometric-animation/` |
+| `logo-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/logo-animation/` |
+| `lottie-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/lottie-animation/` |
 | `lower-thirds` | This skill should be used when the user asks to "make an animated lower third", "add lower thirds", "create a name tag/name lower third", "build broadcast title… |
 | `mic-check` | ✔ Etapa 10. Ritmo de texto em inglês. Repete o /humanizer |
 | `milo-video-script-writer` | ✔ Etapa 6. Repete a `viral-short-form` |
-| `motion-background` | This skill should be used when the user asks to "add an animated background", "build a mesh/gradient background", "make an aurora/shader background", "add const… |
-| `motion-video-director` | ✔ Etapas 8 e 9. 7.700 palavras e muitas instalações (Playwright, Demucs, chaves de API) |
+| `motion-background` | ➜ **No guia desde a v2 (05/12):** `industria/skills/motion-background/` |
+| `motion-video-director` | ➜ **No guia desde a v2 (05/12):** `industria/skills/motion-video-director/` |
 | `page-transition-animation` | This skill should be used when the user asks to "animate page or route transitions", "add a page transition or crossfade between views", "animate route changes … |
 | `particle-system` | This skill should be used when the user asks to "build a particle system", "make confetti/snow/smoke/sparks", "create a connected-dot/constellation network back… |
 | `presentation-video` | This skill should be used when the user asks to "make an animated presentation", "turn a pitch deck into a video", "convert slides/a deck to video", "make a pre… |
@@ -89,14 +89,14 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 | `remotion-templates` | 81 self-contained Remotion templates for charts, cinematic intros, text animations, camera shakes, and video transitions. |
 | `remotion-video` | ✔ Etapa 9. Remotion. Usamos HyperFrames |
 | `shader-glsl` | This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve… |
-| `shot-composition` | ✔ Etapa 8. Composição do quadro. Repete parte da `motion-art-direction` |
-| `svg-animation` | This skill should be used when the user asks to "animate an SVG", "make a line draw itself on", "do a stroke draw-on / signature animation", "morph one shape in… |
+| `shot-composition` | ➜ **No guia desde a v2 (05/12):** `industria/skills/shot-composition/` |
+| `svg-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/svg-animation/` |
 | `testimonial-video` | This skill should be used when the user asks to "make an animated testimonial", "create a quote video", "build a review video", "turn a customer testimonial int… |
-| `threejs-animation` | This skill should be used when the user asks to "build a 3D hero section or WebGL background", "animate a Three.js scene", "play or crossfade GLTF animation cli… |
+| `threejs-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/threejs-animation/` |
 | `video` | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make v… |
 | `video-animatic` | ✔ Etapa 9. Outro motor de render (scene.v1 → HTML). Usamos HyperFrames |
 | `video-shotcraft` | ✔ Etapa 8. Vídeo de produto em Remotion, em chinês, muito grande |
-| `whiteboard-animation` | This skill should be used when the user asks to "make a whiteboard animation", "draw-on explainer", "VideoScribe style", "hand-drawn explainer video", "animate … |
+| `whiteboard-animation` | ➜ **No guia desde a v2 (05/12):** `industria/skills/whiteboard-animation/` |
 | `wrapped-video` | This skill should be used when the user asks to "make a Spotify Wrapped style video", "build a year in review / year-in-review video", "create a personalized da… |
 
 ## Marca (13)
@@ -123,7 +123,7 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 |---|---|
 | `ab-testing` | When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing … |
 | `ad-creative` | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, Li… |
-| `ad-creative-video` | This skill should be used when the user asks to "make a video ad", "create an animated ad", "build a performance/UGC-style ad", "batch-produce ad creative varia… |
+| `ad-creative-video` | ➜ **No guia desde a v2 (05/12):** `industria/skills/ad-creative-video/` |
 | `ads` | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget spl… |
 | `analytics` | When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, … |
 | `atomize-plan` | Plans how one source (an article, transcript, talk, newsletter or long post) becomes native posts across platforms. |
@@ -153,7 +153,7 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 | `conversion-tracking` | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled:… |
 | `copy-editing` | When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. |
 | `copywriting` | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. |
-| `creative-brief` | This skill should be used when the user asks to "write a creative brief", "build a motion brief", "the client doesn't know what they want", "turn this vague cli… |
+| `creative-brief` | ➜ **No guia desde a v2 (05/12):** `industria/skills/creative-brief/` |
 | `cro` | When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or elem… |
 | `d2c-marketing` | Build and execute marketing strategy for Direct-to-Consumer (DTC) brands — customer acquisition, retention, email flows, social proof, subscription models, and … |
 | `dfy-dwy-diy` | Choose the best delivery mechanism for an offer — Done For You, Done With You, or Do It Yourself. |
@@ -168,7 +168,7 @@ As skills baixadas pelo agy que **não** estão no guia. Ficam no disco, em `D:\
 | `influencer-marketing` | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship work… |
 | `landing-page-copy` | Build a high-converting Hormozi-style landing page from an offer or pitch. |
 | `launch` | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early acces… |
-| `launch-video` | This skill should be used when the user asks to "make a launch video", "create a product hype/sizzle film", "build a teaser/trailer for a drop", "do a reveal mo… |
+| `launch-video` | ➜ **No guia desde a v2 (05/12):** `industria/skills/launch-video/` |
 | `lead-magnets` | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templ… |
 | `market-research` | Find the right market, extract real customer pain, and validate demand before building an offer. |
 | `marketing-council` | When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy… |

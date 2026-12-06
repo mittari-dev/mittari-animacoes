@@ -6,7 +6,7 @@ Cada peça passa por cinco portões, nesta ordem. A ordem segue o custo: errar n
 |---|---|---|---|---|
 | 1 | [Roteiro](1-roteiro.md) | Fim da etapa 7, **antes** de gerar voz | 0 a 26 (passa com 20), com 3 eliminatórios e os vetos de R1, R11 e R13 | Volta para a etapa 6 (ou 5). Nada vai para produção |
 | 2 | [Humanizer](2-humanizer.md) | Narração, texto da tela e legenda | Passa ou não passa | No máximo 2 reescritas. Na 3ª, o problema é a ideia: volta para o ângulo |
-| 3 | [Animação](3-animacao.md) | Prévia, antes do render final | 10 camadas, de 0 a 5 | Refaz **só** a camada abaixo de 3 |
+| 3 | [Animação](3-animacao.md) | Prévia, antes do render final | 12 camadas, de 0 a 5 (a 12, Conceito, reprova o formato antigo) | Refaz **só** a camada abaixo de 3 |
 | 4 | [Render](4-render.md) | Depois do render | Conferência técnica automática | Re-renderiza. Se a falha for de cena, só a cena |
 | 5 | [Prontidão](5-prontidao.md) | Antes de ir ao dono | 0 a 100 | Abaixo de 70 não vai ao dono |
 

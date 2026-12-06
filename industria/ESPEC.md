@@ -18,6 +18,13 @@ status: rascunho para o fundador aprovar. Nada é construído antes disso.
 > - **Narração envolvente** (ElevenLabs).
 > - **Um roteiro completo que prende,** e que gera interesse, curiosidade e desejo pelo app.
 >
+> **A v2 (05/12/2026), o que mudou para cumprir o intuito:**
+> 1. **Etapa 8 nova: o conceito visual de cada peça** (`conceito.md`): estilo, tom com "mas não", referências, paleta, fontes, imagens, ponto alto, voz e mapa de som. O dono aprova. Saiu a "linguagem de movimento única por marca".
+> 2. **`industria/estilos.md`:** 8 mundos visuais (cinema documental, colagem de notícia, produto premium, tipografia cinética, maquete isométrica, feito à mão, 3D no pico, dados). Nenhum é o padrão, e o lote não repete estilo.
+> 3. **16 skills saíram do banco e foram para o guia,** lidas e com `ORIGEM.md`. A principal é o `motion-video-director` (direção, som, roteiro de voz para o ElevenLabs, 3D e fontes). As de Remotion ou After Effects entram pela técnica, escrita no HyperFrames.
+> 4. **Etapa 9:** parte do conceito, e não do modelo. A voz é sempre ElevenLabs. O som segue a ordem biblioteca → earshot → som do app → ElevenLabs SFX → Openverse CC0. O mix tem regras (voz acima da trilha, transiente no quadro, −14 LUFS).
+> 5. **Portão 3, camada 12 (Conceito):** o formato antigo tira nota 0 e reprova.
+>
 > **Como usar isso:** uma peça que só repete o formato antigo (tela do app + texto + "manda TESTE"), mesmo bem feita, não cumpre o intuito. O portão 3 (animação) e a revisão julgam também isso.
 
 ## 1. O que é
