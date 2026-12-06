@@ -1,10 +1,13 @@
-# Instala a Indústria de Postagem como a skill "industria-de-postagem".
+﻿# Instala a Indústria de Postagem como a skill "industria-de-postagem".
 # Disco NTFS: cria uma junção (atalho de pasta), que acompanha o repositório sozinha.
 # exFAT (o D: deste notebook): não aceita junção, então copia. Rode de novo depois de cada "git pull".
 # Uso: powershell -ExecutionPolicy Bypass -File ferramentas\instalar-industria.ps1
 
 $origem = (Resolve-Path (Join-Path $PSScriptRoot "..\industria")).Path
+$padrao = Join-Path $env:USERPROFILE ".claude\skills"   # Claude Code em qualquer PC (o remoto usa esta)
+if ((Test-Path (Join-Path $env:USERPROFILE ".claude")) -and -not (Test-Path $padrao)) { New-Item -ItemType Directory -Path $padrao | Out-Null }
 $destinos = @(
+  $padrao,
   "C:\ClaudeCache\skills",                # Claude Code da Central
   "D:\dev\.tools\claude\skills",          # ~/.claude/skills
   "D:\dev\.tools\gemini\config\skills"    # agy
