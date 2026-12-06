@@ -12,7 +12,9 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 
 ## Dá para mostrar na tela (conferido)
 
-- Conversas no celular como o WhatsApp (#149, no ar em 26/11; falta conferir logado).
+- Conversas no celular como o WhatsApp (#149; refeitas em 05/12 no #161 e no #164, com filtros sem barra). **As réplicas em `kit/telas.js` foram copiadas antes disso (05/12, 12h22) e estão desatualizadas** (issue #2).
+- Os avisos flutuam por cima da tela, com uma barra de tempo e o botão de fechar (#162, 05/12). O app toca dois bipes curtos de 880 Hz quando chega um aviso (`alertas-na-tela.tsx`, função `tocar`). Esse é o som de verdade do app.
+- **Áudio do cliente:** desde 05/12 (#158), o áudio que chega pela Kapso vira texto (Groq), e o agente responde ao que foi dito. Sem chave, com falha ou com áudio longo, continua "[o cliente enviou um áudio]". Pela Evolution (QR), não conferi. Roda no backend, que volta com a VPS. **Testar com um áudio real antes de uma peça prometer isso.**
 - "Assumir a conversa" e "Eu vou" no aviso e no sininho (código: `alertas-na-tela.tsx`, `central-de-notificacoes.tsx`, `conversas-page.tsx`, conferido em 02/12).
 - **O agente responde o cliente no WhatsApp do corretor, na hora**, com as perguntas configuradas no Meu Agente (o que procura, o dia da visita; fundador). Ele marca a visita. Uma visita marcada sem corretor gera o aviso "Visita sem corretor" com o botão "Eu vou", e sem ninguém confirmado a Kalli cancela e oferece remarcar (réplica em `kit/telas.js`, a partir do código). **⚠️ Fora do ar até a VPS voltar (02 e 03/01/2027): nenhuma peça que mostra a Kalli respondendo vai ao ar antes disso.**
 - Toda conversa fica na lista de Conversas, inclusive as que a Kalli respondeu sozinha.
@@ -32,7 +34,6 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 
 ## Não existe (não prometer)
 
-- **Entender áudio.** O agente recebe só "[o cliente enviou um áudio]" (`backend-go/pkg/handlers/evolution.go:703`, conferido em 05/12). Não dizer que a Kalli ouve, resume ou responde o conteúdo de um áudio.
 
 - Resposta automática no Direct para "TESTE" e "DEMO". **Hoje a resposta é manual.**
 - Agendamento com 3 lembretes no WhatsApp.
