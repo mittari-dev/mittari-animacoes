@@ -19,7 +19,8 @@ App de atendimento no WhatsApp para corretores e imobiliárias. Produto da Mitta
 - **O Meu Agente** guarda a região e os bairros, a faixa de preço, o que a Kalli não pode prometer, quando chamar o corretor e as perguntas frequentes. A Kalli responde com isso. Fonte: o Zelter configurou os bairros, o "nunca fazer" e 4 perguntas frequentes em 02/12 (lido no banco pela Central), e a implantação do Kit de Venda. **A conferir:** como a resposta sai quando o cliente pergunta de um bairro.
 - A pausa do agente quando a atendente responde (#94, #102, #104, #108).
 - Importação de imóveis por XML e por planilha.
-- **A conferir antes de usar:** a etiqueta "Qualificado" e o aviso "Cliente pronto" (citados no README da U09; não achei o texto exato no código em 02/12).
+- **A etiqueta "Qualificado"** existe (fundador, 05/12). O aviso "Cliente pronto" continua a conferir.
+- **A Kalli responde o cliente em segundos** (fundador, 05/12). Pode ser dito assim.
 
 ## Existe hoje
 
