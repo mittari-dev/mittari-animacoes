@@ -27,13 +27,14 @@ foreach ($pasta in $destinos) {
     }
   }
   $fs = (Get-Volume -DriveLetter $pasta.Substring(0,1)).FileSystemType
-  if ($fs -eq "NTFS") {
+  $fsOrigem = (Get-Volume -DriveLetter $origem.Substring(0,1)).FileSystemType   # junção para exFAT também falha
+  if ($fs -eq "NTFS" -and $fsOrigem -eq "NTFS") {
     if (Test-Path $alvo) { Remove-Item $alvo -Recurse -Force }
     New-Item -ItemType Junction -Path $alvo -Target $origem | Out-Null
     Write-Host "ligado:  $alvo -> $origem"
   } else {
     robocopy $origem $alvo /MIR /NFL /NDL /NJH /NJS /NP | Out-Null
     New-Item -ItemType File -Path (Join-Path $alvo ".instalado-pela-industria") -Force | Out-Null
-    Write-Host "copiado: $alvo ($fs não aceita junção; rode de novo depois de git pull)"
+    Write-Host "copiado: $alvo (junção não funciona com exFAT; rode de novo depois de git pull)"
   }
 }
