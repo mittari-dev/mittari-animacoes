@@ -7,6 +7,18 @@ status: rascunho para o fundador aprovar. Nada é construído antes disso.
 
 # Indústria de Postagem: spec
 
+> **O intuito (fundador, 05/12/2026). Vale acima de qualquer outra seção desta spec.**
+>
+> A Indústria não existe para refazer melhor os vídeos que já fazíamos. Existe para **mudar do zero a maneira de criar e postar**: ideia, ângulo, tema, roteiro, storyboard, código, montagem e postagem. A maneira antiga fica para trás, e os erros dela não voltam (ver as auditorias e `marcas/kalli/regras.md`).
+>
+> O que o vídeo novo precisa ter:
+> - **Cara de cinema.** Design de verdade, com fontes diferentes, técnicas de design interessantes e movimento fluido. Uma coisa bonita e sólida.
+> - **Som:** um SFX para cada acontecimento da tela.
+> - **Narração envolvente** (ElevenLabs).
+> - **Um roteiro completo que prende,** e que gera interesse, curiosidade e desejo pelo app.
+>
+> **Como usar isso:** uma peça que só repete o formato antigo (tela do app + texto + "manda TESTE"), mesmo bem feita, não cumpre o intuito. O portão 3 (animação) e a revisão julgam também isso.
+
 ## 1. O que é
 
 Uma fábrica de conteúdo dentro deste repositório. Ela leva qualquer marca da **etapa 0** (quem somos e o que existe de verdade) até a **etapa final** (o vídeo pronto, postado e medido).
